@@ -60,9 +60,9 @@ QComboBox {
     border: 1px solid #B8C2CC;
     border-radius: 8px;
     padding: 6px 10px;
-    min-height: 28px;
+    min-height: 35px;
     font-family: "Sakkal Majalla";
-    font-size: 28px;
+    font-size: 32px;
     }
 
 QComboBox:hover {
@@ -94,9 +94,62 @@ QLabel {
     background-color: transparent;
     color: #333333;
     font-family: "Sakkal Majalla";
-    font-size: 25px;
+    font-size: 45px;
     font-weight: bold;
     padding: 2px;
     }
+QLineEdit {
+    background-color: white;
+    border: 1px solid #B8C2CC;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 30px;
+    color: #333333;
+    }
+    QLineEdit:focus {
+    border: 2px solid #3E6DEC;
+    }
+    QLineEdit:hover {
+    border: 1px solid #3E6DEC;
+    }
+    QLineEdit::placeholder {
+    color: #999999;
+    }
+            QTableWidget {
+    background-color: #e0e0d1;
+    gridline-color: #999;
+    font-size: 30px;
+    font-family: 'Sakkal Majalla';
+    border: 2px solid #d1d9e6;
+    border-radius: 10px;
+}
+
+QTableWidget::item {
+    padding: 6px;
+}
+
+QTableWidget::item:selected {
+    background-color: #1e90ff;
+    color: white;
+}
+
+QTableView {
+    background-color: #e0e0d1;
+}
+
+QTableView::item {
+    padding: 6px;
+}
+
+QHeaderView::section {
+    background-color: #E6FFE6;
+    color: black;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 6px;
+    border: none;
+    border-right: 2px solid #999999;   /* خط فاصل عمودي */
+    border-bottom: 2px solid #999999;  /* خط فاصل أفقي */
+}
 """)
     

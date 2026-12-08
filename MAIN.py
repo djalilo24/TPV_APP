@@ -96,6 +96,8 @@ class Ui_MainWindow(object):
         trans_page = Transp() 
         self.pages.addWidget(trans_page)
         self.pages.setCurrentWidget(trans_page)    
+    def fun_call_add_op(self):       
+        print("call form_transp from main window")
         
 if __name__ == "__main__":
     import sys
