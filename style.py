@@ -26,10 +26,8 @@ QPushButton#btn_menu {
 }
 
 QPushButton#btn_menu:hover {
-    background-color: #DCE8DF;
-    border-color: #8E8EDB;
+    background-color: #C5D8CA;
 }
-
 
 QPushButton#btn_menu:checked {
     background-color: #DCE8DF;
@@ -37,23 +35,26 @@ QPushButton#btn_menu:checked {
     font-weight: bold;
 }
 QWidget#transp_page {background-color: #DCE8DF;}
-QPushButton#simple_btn{
-    background-color: #6B4F3A; 
-    color: black;
-    border: none;
+QPushButton#simple_btn {
+    background-color: #6B4F3A;
+    color: white;
+    border: 2px solid #6B4F3A;
     border-radius: 8px;
     padding: 8px;
     font-family: 'Sakkal Majalla';
     font-size: 38px;
     font-weight: bold;
-    }
+}
 
 QPushButton#simple_btn:hover {
+    background-color: #8B6B50;
     color: white;
-    }
+}
+
 QPushButton#simple_btn:pressed {
-        background-color: #16213E;
-    }
+    background-color: #16213E;
+    color: white;
+}
 QComboBox {
     background-color: white;
     color: #2C3E50;
