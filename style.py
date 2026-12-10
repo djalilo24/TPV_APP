@@ -151,5 +151,34 @@ QHeaderView::section {
     border-right: 2px solid #999999;   /* خط فاصل عمودي */
     border-bottom: 2px solid #999999;  /* خط فاصل أفقي */
 }
+
+QTabWidget::pane {
+    border: 1px solid #D0D7DE;
+    border-radius: 6px;
+    background: white;
+}
+
+QTabBar::tab {
+   background: #E8EDF3;
+    color: #333333;
+    min-width: 180px;
+    min-height: 45px;
+    padding: 8px 20px;
+    margin-right: 3px;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+QTabBar::tab:selected {
+    background: #1976D2;
+    color: white;
+}
+
+QTabBar::tab:hover:!selected {
+    background: #BBDEFB;
+    color: #1565C0;
+}
 """)
     

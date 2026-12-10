@@ -1,4 +1,5 @@
 from PyQt5 import QtCore, QtGui, QtWidgets
+from form_transp import FormTransp
 from style import use_style
 from PyQt5.QtGui import QIcon
 from home import Home
@@ -93,11 +94,15 @@ class Ui_MainWindow(object):
         self.pages.setCurrentWidget(home_page)   
     #bouton transporteurs========    
     def transp_button_clicked(self):
-        trans_page = Transp() 
+        trans_page = Transp(main_window=self) 
         self.pages.addWidget(trans_page)
         self.pages.setCurrentWidget(trans_page)    
     def fun_call_add_op(self):       
         print("call form_transp from main window")
+        form_transp = FormTransp()
+        self.pages.addWidget(form_transp)
+        self.pages.setCurrentWidget(form_transp) 
+
         
 if __name__ == "__main__":
     import sys

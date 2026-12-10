@@ -2,8 +2,9 @@ from PyQt5 import QtCore, QtGui, QtWidgets
 import mysql
 from dateutil.relativedelta import relativedelta
 class Transp(QtWidgets.QWidget):
-    def __init__(self, parent=None):
-        super().__init__(parent)
+    def __init__(self, main_window=None):
+        super().__init__()
+        self.main_window = main_window
         self.transp_ui()
     def transp_ui(self):
          
@@ -56,7 +57,7 @@ class Transp(QtWidgets.QWidget):
         self.btn_search.setIcon(QtGui.QIcon("icons/search.png"))
         self.group_search.addWidget(self.btn_search,alignment=QtCore.Qt.AlignRight)
         self.btn_search.setCursor(QtGui.QCursor(QtCore.Qt.PointingHandCursor))
-        self.btn_search.setToolTip("  Ajouter un nouveau transporteur")
+        self.btn_search.setToolTip("  قثم بالبحث عن الناقلي")
         self.btn_search.setIconSize(QtCore.QSize(30, 30))
         self.btn_search.setObjectName("simple_btn")
         self.btn_search.clicked.connect(self.search_button_clicked) 
@@ -76,10 +77,11 @@ class Transp(QtWidgets.QWidget):
 
     #=============function choose=========================
     def search_button_clicked(self):
-        self.table_op.setRowCount(0)  # مسح الجدول قبل البحث
+        self.table_op.setRowCount(0)  # delete all informations on table
         choix = self.search_transp.currentText()
         value = self.line_valua.text().strip()
         self.line_valua.clear()
+   #=======================رقم القيد======================
         if choix == "رقم القيد":
             try:
               conn = mysql.connector.connect(
@@ -242,7 +244,7 @@ class Transp(QtWidgets.QWidget):
                self.line_valua.setEnabled(True)
                self.line_valua.setPlaceholderText("أدخل رقم القيد")
                self.line_valua.clear()
-               self.line_valua.setValidator(QtGui.QIntValidator())  # السماح فقط بالأرقام
+               self.line_valua.setValidator(QtGui.QIntValidator())  
          elif self.search_transp.currentText() == "اللقب":
                self.line_valua.setEnabled(True)
                self.line_valua.setPlaceholderText("أدخل اللقب")   
@@ -252,9 +254,9 @@ class Transp(QtWidgets.QWidget):
                self.line_valua.setEnabled(True)
                self.line_valua.setPlaceholderText("Entrez le nom")   
                self.line_valua.clear()
-               self.line_valua.setValidator(FR)  # السماح فقط بالأحرف والمسافات
+               self.line_valua.setValidator(FR) 
 #=====================add operator=========================
     def call_form_transp(self):
-         print("oui")
+         self.main_window.fun_call_add_op()#calls function in main.py and it calls from_transp.py
 
 
